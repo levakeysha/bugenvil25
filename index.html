@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugenvil 25 🏡</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #2e1065 0%, #4c1d95 40%, #7c3aed 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        header p {
+            margin-top: 12px;
+            font-size: 1.1rem;
+            color: #e9d5ff;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            max-width: 1100px;
+            width: 100%;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 20px;
+            padding: 35px 30px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.18);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .card .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            color: #f3e8ff;
+        }
+
+        .card a {
+            display: inline-block;
+            text-decoration: none;
+            background: #a855f7;
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .card a:hover {
+            background: #c084fc;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 60px;
+            font-size: 0.9rem;
+            color: #d8b4fe;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 32px 16px; }
+            header { margin-bottom: 32px; }
+            header h2 { font-size: 2rem; }
+            .container { gap: 18px; }
+            .card { width: 100%; max-width: 340px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Keuangan Keluarga 🏡</h2>
+        <p>Satu system Keuangan Bersama</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <div class="icon">🛋️</div>
+            <h2>Papa</h2>
+            <a href="https://flat-thunder-2828.levakeysha.workers.dev/">Pengeluaran</a>
+        </section>
+
+        <section class="card">
+            <div class="icon">🧹</div>
+            <h2>Mama</h2>
+            <a href="url">Pengeluaran</a>
+        </section>
+
+        <section class="card">
+            <div class="icon">🍳</div>
+            <h2>Kategori pengeluaran</h2>
+            <a href="url3">Anak - Mobil - Dapur</a>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Kebutuhan Rumah 🏡 — Semua Hak Dilindungi
+    </footer>
+</body>
+</html>
