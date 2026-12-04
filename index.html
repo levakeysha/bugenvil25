@@ -26,9 +26,42 @@
         header {
             text-align: center;
             margin-bottom: 50px;
+            position: relative;
+            width: 100%;
+        }
+
+        /* TOMBOL HOME / DASHBOARD UTAMA */
+        .btn-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            position: absolute;
+            top: 0;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #f3e8ff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            backdrop-filter: blur(8px);
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-home:hover {
+            background: rgba(255, 255, 255, 0.28);
+            transform: translateY(-2px);
         }
 
         header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        header h2 {
             font-size: 2.8rem;
             letter-spacing: 2px;
             text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
@@ -101,10 +134,26 @@
             text-align: center;
         }
 
+        footer a {
+            color: #f3e8ff;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
         @media (max-width: 600px) {
             body { padding: 32px 16px; }
             header { margin-bottom: 32px; }
+            header h1,
             header h2 { font-size: 2rem; }
+            .btn-home {
+                position: static;
+                display: inline-flex;
+                margin-bottom: 20px;
+            }
             .container { gap: 18px; }
             .card { width: 100%; max-width: 340px; }
         }
@@ -112,6 +161,9 @@
 </head>
 <body>
     <header>
+        <!-- TOMBOL HOME / BACK KE DASHBOARD UTAMA -->
+        <a href="https://levakeysha.github.io/bugenvil25/" class="btn-home">🏠 Dashboard Utama</a>
+
         <h2>Keuangan Keluarga 🏡</h2>
         <p>Satu system Keuangan Bersama</p>
     </header>
@@ -138,6 +190,8 @@
 
     <footer>
         &copy; 2025 Kebutuhan Rumah 🏡 — Semua Hak Dilindungi
+        <br><br>
+        <a href="https://levakeysha.github.io/bugenvil25/">🏠 Kembali ke Dashboard Utama</a>
     </footer>
 </body>
 </html>
